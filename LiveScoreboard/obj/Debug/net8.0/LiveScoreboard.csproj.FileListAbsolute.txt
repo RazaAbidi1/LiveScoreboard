@@ -1,0 +1,11 @@
+C:\Users\RAZA ALI\LiveScoreboard\LiveScoreboard\bin\Debug\net8.0\LiveScoreboard.deps.json
+C:\Users\RAZA ALI\LiveScoreboard\LiveScoreboard\bin\Debug\net8.0\LiveScoreboard.dll
+C:\Users\RAZA ALI\LiveScoreboard\LiveScoreboard\bin\Debug\net8.0\LiveScoreboard.pdb
+C:\Users\RAZA ALI\LiveScoreboard\LiveScoreboard\obj\Debug\net8.0\LiveScoreboard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RAZA ALI\LiveScoreboard\LiveScoreboard\obj\Debug\net8.0\LiveScoreboard.AssemblyInfoInputs.cache
+C:\Users\RAZA ALI\LiveScoreboard\LiveScoreboard\obj\Debug\net8.0\LiveScoreboard.AssemblyInfo.cs
+C:\Users\RAZA ALI\LiveScoreboard\LiveScoreboard\obj\Debug\net8.0\LiveScoreboard.csproj.CoreCompileInputs.cache
+C:\Users\RAZA ALI\LiveScoreboard\LiveScoreboard\obj\Debug\net8.0\LiveScoreboard.dll
+C:\Users\RAZA ALI\LiveScoreboard\LiveScoreboard\obj\Debug\net8.0\refint\LiveScoreboard.dll
+C:\Users\RAZA ALI\LiveScoreboard\LiveScoreboard\obj\Debug\net8.0\LiveScoreboard.pdb
+C:\Users\RAZA ALI\LiveScoreboard\LiveScoreboard\obj\Debug\net8.0\ref\LiveScoreboard.dll
